@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Superhero Database App</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <h1>Superhero Database</h1>
+
+  <input type="text" id="buscador" placeholder="Buscar heroe...">
+
+  <div id="filtros">
+    <button onclick="filtrarPublisher('all')">Todos</button>
+    <button onclick="filtrarPublisher('Marvel Comics')">Marvel</button>
+    <button onclick="filtrarPublisher('DC Comics')">DC</button>
+    <button onclick="verFavoritos()">Favoritos</button>
+
+    <select id="ordenar">
+      <option value="">Ordenar por...</option>
+      <option value="intelligence">Más inteligentes</option>
+      <option value="strength">Más fuertes</option>
+      <option value="speed">Más rápidos</option>
+      <option value="power">Más poderosos</option>
+    </select>
+  </div>
+
+  <div id="contenedor"></div>
+
+  <!-- modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="cerrar">&times;</span>
+      <img id="heroImg" class="hero-img">
+      <h2 id="titulo"></h2>
+      <p><strong>Nombre original:</strong> <span id="tituloOriginal"></span></p>
+      <p><strong>Publisher:</strong> <span id="director"></span></p>
+      <p><strong>Gender:</strong> <span id="anio"></span></p>
+      <p><strong>Poder:</strong> <span id="score"></span></p>
+      <div id="statsModal"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
